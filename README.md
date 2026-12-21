@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+![Fardhan Al Biansya](assets/images/github-header-banner.png)
+
 <!--
 **fardhanalbiansya/fardhanalbiansya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
