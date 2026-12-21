@@ -1,5 +1,3 @@
-## Hi there 👋
-
 ![Fardhan Al Biansya](assets/images/github-header-banner.png)
 
 <!--
