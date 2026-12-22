@@ -8,7 +8,7 @@
 ### Tech Stack & Tools
 
 <p>
-  <strong>Programming Languages</strong><br>
+  <img src="assets/images/category-titles/programming-languages.svg" alt="Programming Languages" width="235" height="24"><br>
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" height="24">
   <img src="https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue" alt="Python" height="24">
   <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" alt="R" height="24">
