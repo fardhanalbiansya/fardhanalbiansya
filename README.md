@@ -5,7 +5,7 @@
 
 ---
 
-### Tech Stack
+### Tech Stack & Tools
 
 <p>
   <strong>Programming Languages</strong><br>
@@ -46,13 +46,7 @@
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" height="24">
   <img src="https://img.shields.io/badge/Docker_Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker Compose" height="24">
   <img src="https://img.shields.io/badge/Waitress-444444?style=for-the-badge" alt="Waitress" height="24">
-</p>
-
----
-
-### Tools & Platforms
-
-<p>
+  <br>
   <strong>Development Tools</strong><br>
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" height="24">
   <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" height="24">
