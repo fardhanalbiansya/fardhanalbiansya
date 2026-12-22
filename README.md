@@ -24,3 +24,5 @@ Here are some ideas to get you started:
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white" />
   <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
 </p>
+
+<img data-importer="snake" src="https://raw.githubusercontent.com/fardhanalbiansya/fardhanalbiansya/snake-output/snake.svg" alt="Snake animation" />
