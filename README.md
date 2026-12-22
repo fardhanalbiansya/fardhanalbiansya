@@ -25,4 +25,8 @@ Here are some ideas to get you started:
   <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
 </p>
 
-<img data-importer="snake" src="https://raw.githubusercontent.com/fardhanalbiansya/fardhanalbiansya/snake-output/snake.svg" alt="Snake animation" />
+<picture data-importer="pacman">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fardhanalbiansya/fardhanalbiansya/pacman-output/pacman-contribution-graph-dark.svg?game=pacman">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/fardhanalbiansya/fardhanalbiansya/pacman-output/pacman-contribution-graph.svg?game=pacman">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/fardhanalbiansya/fardhanalbiansya/pacman-output/pacman-contribution-graph.svg?game=pacman">
+</picture>
